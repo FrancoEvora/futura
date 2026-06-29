@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Futura Casa">
+  <rect width="512" height="512" rx="116" fill="#101114"/>
+  <path d="M124 151c0-28 20-48 49-48h162v50H182c-6 0-9 3-9 9v62h137v49H173v136h-49V151Z" fill="#F7F1E9"/>
+  <path d="M339 358c0-42 31-73 75-73h26v51h-24c-16 0-27 10-27 24s11 25 27 25h24v49h-29c-42 0-72-31-72-76Z" fill="#E76F47"/>
+</svg>
